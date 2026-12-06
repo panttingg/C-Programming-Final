@@ -49,8 +49,21 @@ C언어를 기반으로 대학생의 성적, 취득학점, 평균 평점 및 장
 5. Ctrl + F5를 눌러 실행합니다.
 6. 메뉴 번호를 입력하여 원하는 기능을 사용합니다.
 
+
 ## 8. 실행 화면
-실행 화면 스크린샷은 screenshots 폴더에 첨부합니다.
+
+### 메인 메뉴
+![메인 메뉴](screenshots/menu.png)
+
+### 과목 등록
+![과목 등록](screenshots/register.png)
+
+### 성적 조회 및 평균 평점
+![성적 조회](screenshots/grades.png)
+
+### 장학금 관리
+![장학금 관리](screenshots/scholarship.png)
+
 
 ## 9. 생성형 AI 활용
 프로그램 구조 설계, C언어 코드 작성, 오류 해결 및 README 작성에 도움을 받았습니다.
